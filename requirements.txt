@@ -1,4 +1,7 @@
-streamlit==1.45.1
-pandas==2.2.3
-plotly==5.24.1
-numpy==2.1.3
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+seaborn
+Pillow
